@@ -1,0 +1,7 @@
+CREATE TABLE notes (
+    id CHAR(36) NOT NULL DEFAULT (UUID()),
+    title VARCHAR(120) NOT NULL,
+    content VARCHAR(1000),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id)
+);
